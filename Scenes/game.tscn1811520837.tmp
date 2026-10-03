@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://boqpd26rb5mf2"]
+
+[ext_resource type="Texture2D" uid="uid://bpia7j15ydn8u" path="res://Assets/Terrain.png" id="1_ebmjs"]
+[ext_resource type="PackedScene" uid="uid://b6wbctpyji4of" path="res://Scenes/paddle.tscn" id="2_qxrlw"]
+[ext_resource type="PackedScene" uid="uid://cn7b5p6tv4wjl" path="res://Scenes/ball.tscn" id="3_wrm1d"]
+
+[node name="Game" type="Node2D" unique_id=818888272]
+
+[node name="GUI" type="Control" parent="." unique_id=1201038479]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="GUI" unique_id=1977576348]
+layout_mode = 0
+offset_right = 1080.0
+offset_bottom = 720.0
+texture = ExtResource("1_ebmjs")
+
+[node name="Label" type="Label" parent="GUI" unique_id=358950178]
+layout_mode = 0
+offset_left = 41.0
+offset_top = 18.0
+offset_right = 261.0
+offset_bottom = 106.0
+theme_override_colors/font_color = Color(0.078431375, 0.627451, 0.18039216, 1)
+theme_override_font_sizes/font_size = 64
+text = "SCORE:"
+
+[node name="Paddle" parent="." unique_id=417885565 instance=ExtResource("2_qxrlw")]
+position = Vector2(86, 275)
+
+[node name="Ball" parent="." unique_id=913472784 instance=ExtResource("3_wrm1d")]
+position = Vector2(517, 301)
