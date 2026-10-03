@@ -2,6 +2,7 @@ extends CanvasLayer
 
 signal start_game
 signal pause_game
+signal unpause_game
 var score_p1: int = 0
 var score_p2: int = 0
 
@@ -38,7 +39,8 @@ func _on_start_button_pressed() -> void:
 	update_score("p2", score_p2)
 
 
-
-
-func _on_button_pressed() -> void:
-	pause_game.emit()
+func _on_button_toggled(toggled_on: bool) -> void:
+	if toggled_on:
+		pause_game.emit()
+	else:
+		unpause_game.emit()

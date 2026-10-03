@@ -24,6 +24,10 @@ window/size/window_height_override=720
 window/stretch/mode="viewport"
 window/stretch/scale_mode="integer"
 
+[editor]
+
+movie_writer/movie_file="C:/Users/okese/Gamedev/Game1_Pong/Demo_movies/demo1.avi"
+
 [gui]
 
 theme/default_font_antialiasing=0

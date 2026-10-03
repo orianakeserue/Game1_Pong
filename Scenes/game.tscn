@@ -16,6 +16,14 @@ size = Vector2(1.875, 87.5)
 [node name="Game" type="Node" unique_id=1593699322]
 script = ExtResource("1_wowpa")
 
+[node name="Backgorund" type="CanvasLayer" parent="." unique_id=376480830]
+layer = -2
+
+[node name="ColorRect" type="ColorRect" parent="Backgorund" unique_id=399661598]
+offset_right = 256.0
+offset_bottom = 224.0
+color = Color(0, 0, 0, 1)
+
 [node name="Terrain" parent="." unique_id=131448666 instance=ExtResource("1_wrm1d")]
 position = Vector2(128, 105)
 
@@ -59,6 +67,7 @@ debug_color = Color(0.09871853, 0.64865506, 1.92523e-07, 0.41960785)
 
 [connection signal="pause_game" from="UI" to="." method="_on_ui_pause_game"]
 [connection signal="start_game" from="UI" to="." method="_on_ui_start_game"]
+[connection signal="unpause_game" from="UI" to="." method="_on_ui_unpause_game"]
 [connection signal="body_entered" from="P2_Scores" to="." method="_on_p_2_scores_body_entered"]
 [connection signal="body_entered" from="P2_Scores" to="UI" method="_on_p_2_scores_body_entered"]
 [connection signal="body_entered" from="P1_Scores" to="." method="_on_p_1_scores_body_entered"]

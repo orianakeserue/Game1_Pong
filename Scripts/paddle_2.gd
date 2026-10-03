@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 150.0
+var speed = 0.0
 
 func _physics_process(delta: float) -> void:
 	# Get the input direction and handle the movement/deceleration.
@@ -12,8 +12,8 @@ func _physics_process(delta: float) -> void:
 	elif Input.is_action_pressed("ui_up"):
 		direction = -1
 	if direction != 0:
-		velocity.y = direction * SPEED
+		velocity.y = direction * speed
 	else:
-		velocity.y = move_toward(velocity.y, 0, SPEED)
+		velocity.y = move_toward(velocity.y, 0, speed)
 
 	move_and_slide()
