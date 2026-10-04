@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cn7b5p6tv4wjl" path="res://Scenes/ball.tscn" id="3_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://teajrrhy6jx1" path="res://Scenes/paddle_2.tscn" id="4_3dryh"]
 [ext_resource type="PackedScene" uid="uid://yt1ns1gh0e1x" path="res://Scenes/ui.tscn" id="5_i6g32"]
+[ext_resource type="PackedScene" uid="uid://1lvb53p4vbd1" path="res://Scenes/paddle_ai.tscn" id="7_1l0tm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6sbht"]
 size = Vector2(2.5, 87)
@@ -62,6 +63,9 @@ collision_mask = 4
 position = Vector2(62, 3)
 shape = SubResource("RectangleShape2D_nff1w")
 debug_color = Color(0.09871853, 0.64865506, 1.92523e-07, 0.41960785)
+
+[node name="PaddleAI" parent="." unique_id=71832506 instance=ExtResource("7_1l0tm")]
+position = Vector2(171, 121)
 
 [connection signal="pause_game" from="UI" to="." method="_on_ui_pause_game"]
 [connection signal="start_game" from="UI" to="." method="_on_ui_start_game"]

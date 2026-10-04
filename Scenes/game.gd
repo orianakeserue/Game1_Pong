@@ -4,6 +4,7 @@ extends Node
 @onready var ball: CharacterBody2D = $Ball
 @onready var paddle_1: CharacterBody2D = $Paddle1
 @onready var paddle_2: CharacterBody2D = $paddle2
+@onready var paddle_ai: CharacterBody2D = $PaddleAI
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -19,6 +20,7 @@ func _on_ui_start_game() -> void:
 	ball.start()
 	paddle_1.speed = 100.0
 	paddle_2.speed = 100.0
+	paddle_ai.speed = 100.0
 	
 func game_over() -> void:
 	if ui.score_p1 >= 21 or ui.score_p2 >= 21:
