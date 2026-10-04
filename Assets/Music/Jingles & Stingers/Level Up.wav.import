@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dcs1esj77dbrt"
+path="res://.godot/imported/Level Up.wav-97e55bc8ff42722c3843589632640011.sample"
+
+[deps]
+
+source_file="res://Assets/Music/Jingles & Stingers/Level Up.wav"
+dest_files=["res://.godot/imported/Level Up.wav-97e55bc8ff42722c3843589632640011.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=true
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dnoanyclhtgbh"
+path="res://.godot/imported/Log Off.wav-294ecd54b58834c3f0f62fda3e116b24.sample"
+
+[deps]
+
+source_file="res://Assets/Music/Jingles & Stingers/Log Off.wav"
+dest_files=["res://.godot/imported/Log Off.wav-294ecd54b58834c3f0f62fda3e116b24.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=true
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

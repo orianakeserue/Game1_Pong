@@ -9,7 +9,6 @@ extends Node
 func _ready() -> void:
 	pass # Replace with function body.
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	game_over()
@@ -18,9 +17,8 @@ func _on_ui_start_game() -> void:
 	ui.score_p1 = 0
 	ui.score_p2 = 0
 	ball.start()
-	$StartSound.playing = true
-	paddle_1.speed = 150.0
-	paddle_2.speed = 150.0
+	paddle_1.speed = 100.0
+	paddle_2.speed = 100.0
 	
 func game_over() -> void:
 	if ui.score_p1 >= 21 or ui.score_p2 >= 21:

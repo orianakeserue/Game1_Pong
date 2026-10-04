@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://teajrrhy6jx1"]
 
 [ext_resource type="Script" uid="uid://u4x7rtklwovh" path="res://Scripts/paddle_2.gd" id="1_bc1x3"]
-[ext_resource type="Texture2D" uid="uid://diq504cu6jvfr" path="res://Assets/Paddle.png" id="1_mufcy"]
+[ext_resource type="Texture2D" uid="uid://diq504cu6jvfr" path="res://Assets/Sprites/Paddle.png" id="1_mufcy"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_krcey"]
-size = Vector2(3, 10)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1l0tm"]
+radius = 1.0
+height = 12.0
 
 [node name="paddle2" type="CharacterBody2D" unique_id=539957736]
 script = ExtResource("1_bc1x3")
@@ -13,5 +14,5 @@ script = ExtResource("1_bc1x3")
 texture = ExtResource("1_mufcy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1726610539]
-position = Vector2(0, -1)
-shape = SubResource("RectangleShape2D_krcey")
+position = Vector2(-1, -1)
+shape = SubResource("CapsuleShape2D_1l0tm")
