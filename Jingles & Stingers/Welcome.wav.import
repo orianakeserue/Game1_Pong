@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dpgpu70pdvsra"
+path="res://.godot/imported/Welcome.wav-d6187ca234d3c642432f8bedd4894d60.sample"
+
+[deps]
+
+source_file="res://Jingles & Stingers/Welcome.wav"
+dest_files=["res://.godot/imported/Welcome.wav-d6187ca234d3c642432f8bedd4894d60.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

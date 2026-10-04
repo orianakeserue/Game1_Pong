@@ -18,6 +18,7 @@ func _on_ui_start_game() -> void:
 	ui.score_p1 = 0
 	ui.score_p2 = 0
 	ball.start()
+	$StartSound.playing = true
 	paddle_1.speed = 150.0
 	paddle_2.speed = 150.0
 	

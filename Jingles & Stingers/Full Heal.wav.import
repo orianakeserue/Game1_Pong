@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bp25qc3jkw88f"
+path="res://.godot/imported/Full Heal.wav-eee01cb7399ae32355d9a47059ebae9d.sample"
+
+[deps]
+
+source_file="res://Jingles & Stingers/Full Heal.wav"
+dest_files=["res://.godot/imported/Full Heal.wav-eee01cb7399ae32355d9a47059ebae9d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

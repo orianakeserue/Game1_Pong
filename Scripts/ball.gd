@@ -5,7 +5,8 @@ var direction: Vector2
 var ball_speed = 80
 
 func start():
-	await get_tree().create_timer(0.8).timeout
+	velocity = Vector2(0, 0)
+	await get_tree().create_timer(1.5).timeout
 	position = get_viewport_rect().size / 2
 	var random_direction = randf()
 	if random_direction < 0.5:
@@ -22,7 +23,6 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
 	if position.x >= 178 or position.x <= 77:
-		velocity = Vector2(0, 0)
 		start()
 	var collision = move_and_collide(velocity * delta)
 	if collision:
