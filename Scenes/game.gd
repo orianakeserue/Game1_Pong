@@ -31,3 +31,21 @@ func _on_ui_pause_game() -> void:
 
 func _on_ui_unpause_game() -> void:
 	get_tree().paused = false
+
+
+func _on_ui_playing_mode(mode: Variant) -> void:
+	if mode == "single":
+		paddle_ai.show()
+		paddle_2.hide()
+		paddle_2.set_collision_layer_value(2, false)
+		paddle_2.set_collision_mask_value(1, false)
+		paddle_ai.set_collision_layer_value(2, true)
+		paddle_ai.set_collision_mask_value(1, true)
+	elif mode == "multi":
+		paddle_ai.hide()
+		paddle_2.show()
+		paddle_2.set_collision_layer_value(2, true)
+		paddle_2.set_collision_mask_value(1, true)
+		paddle_ai.set_collision_layer_value(2, false)
+		paddle_ai.set_collision_mask_value(1, false)
+		

@@ -65,9 +65,10 @@ shape = SubResource("RectangleShape2D_nff1w")
 debug_color = Color(0.09871853, 0.64865506, 1.92523e-07, 0.41960785)
 
 [node name="PaddleAI" parent="." unique_id=71832506 instance=ExtResource("7_1l0tm")]
-position = Vector2(171, 121)
+position = Vector2(176, 120)
 
 [connection signal="pause_game" from="UI" to="." method="_on_ui_pause_game"]
+[connection signal="playing_mode" from="UI" to="." method="_on_ui_playing_mode"]
 [connection signal="start_game" from="UI" to="." method="_on_ui_start_game"]
 [connection signal="unpause_game" from="UI" to="." method="_on_ui_unpause_game"]
 [connection signal="body_entered" from="P2_Scores" to="." method="_on_p_2_scores_body_entered"]
