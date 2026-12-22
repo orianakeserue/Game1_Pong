@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cn7b5p6tv4wjl" path="res://Scenes/ball.tscn" id="3_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://teajrrhy6jx1" path="res://Scenes/paddle_2.tscn" id="4_3dryh"]
 [ext_resource type="PackedScene" uid="uid://yt1ns1gh0e1x" path="res://Scenes/ui.tscn" id="5_i6g32"]
+[ext_resource type="PackedScene" uid="uid://1lvb53p4vbd1" path="res://Scenes/paddle_ai.tscn" id="7_1l0tm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6sbht"]
 size = Vector2(2.5, 87)
@@ -35,9 +36,7 @@ collision_layer = 2
 [node name="Ball" parent="." unique_id=913472784 instance=ExtResource("3_wrm1d")]
 process_mode = 1
 top_level = true
-position = Vector2(89, 68)
-collision_layer = 4
-collision_mask = 3
+position = Vector2(124, 86)
 
 [node name="UI" parent="." unique_id=686922375 instance=ExtResource("5_i6g32")]
 
@@ -51,7 +50,7 @@ collision_layer = 0
 collision_mask = 4
 
 [node name="P2_Scores" type="CollisionShape2D" parent="P2_Scores" unique_id=1510857147]
-position = Vector2(-46, 2)
+position = Vector2(-51, 2)
 shape = SubResource("RectangleShape2D_6sbht")
 debug_color = Color(0.99466485, 0, 0.22583735, 0.41960785)
 
@@ -61,11 +60,15 @@ collision_layer = 0
 collision_mask = 4
 
 [node name="P1_Scores" type="CollisionShape2D" parent="P1_Scores" unique_id=1453594561]
-position = Vector2(58.9375, 3)
+position = Vector2(62, 3)
 shape = SubResource("RectangleShape2D_nff1w")
 debug_color = Color(0.09871853, 0.64865506, 1.92523e-07, 0.41960785)
 
+[node name="PaddleAI" parent="." unique_id=71832506 instance=ExtResource("7_1l0tm")]
+position = Vector2(176, 120)
+
 [connection signal="pause_game" from="UI" to="." method="_on_ui_pause_game"]
+[connection signal="playing_mode" from="UI" to="." method="_on_ui_playing_mode"]
 [connection signal="start_game" from="UI" to="." method="_on_ui_start_game"]
 [connection signal="unpause_game" from="UI" to="." method="_on_ui_unpause_game"]
 [connection signal="body_entered" from="P2_Scores" to="." method="_on_p_2_scores_body_entered"]

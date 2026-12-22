@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://fa4i4ox5ac82"
+path="res://.godot/imported/Swoosh Pirate Ship.wav-9bbab1b82279052f422acb2befd5d176.sample"
+
+[deps]
+
+source_file="res://Assets/Music/Motions and Impacts/Swoosh Pirate Ship.wav"
+dest_files=["res://.godot/imported/Swoosh Pirate Ship.wav-9bbab1b82279052f422acb2befd5d176.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

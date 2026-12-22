@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://olipy7acau1"]
 
-[ext_resource type="Texture2D" uid="uid://bpia7j15ydn8u" path="res://Assets/Terrain.png" id="1_g24sy"]
+[ext_resource type="Texture2D" uid="uid://bpia7j15ydn8u" path="res://Assets/Sprites/Terrain.png" id="1_g24sy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vpddc"]
 size = Vector2(128, 3.5)

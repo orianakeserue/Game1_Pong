@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cn7b5p6tv4wjl"]
+
+[ext_resource type="Texture2D" uid="uid://d1d17q7x3plsr" path="res://Assets/Ball.png" id="1_d60mj"]
+[ext_resource type="Script" uid="uid://iaw2nepoja8h" path="res://Scripts/ball.gd" id="1_ij5cq"]
+[ext_resource type="AudioStream" uid="uid://dh5dyqloub4ty" path="res://Jingles & Stingers/Count Down.wav" id="3_376qj"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vpddc"]
+radius = 3.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6sbht"]
+radius = 4.0
+
+[node name="Ball" type="CharacterBody2D" unique_id=608532918]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_ij5cq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1852045603]
+texture = ExtResource("1_d60mj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=863303353]
+shape = SubResource("CircleShape2D_vpddc")
+
+[node name="Timer" type="Timer" parent="." unique_id=217081675]
+wait_time = 1.5
+one_shot = true
+autostart = true
+
+[node name="AccelerationZone" type="Area2D" parent="." unique_id=1092568725]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AccelerationZone" unique_id=839482734]
+shape = SubResource("CircleShape2D_6sbht")
+debug_color = Color(0.99777037, 0, 0.16875929, 0.41960785)
+
+[node name="StartSound" type="AudioStreamPlayer2D" parent="." unique_id=1657930933]
+stream = ExtResource("3_376qj")
+pitch_scale = 1.2
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="body_entered" from="AccelerationZone" to="." method="_on_acceleration_zone_body_entered"]

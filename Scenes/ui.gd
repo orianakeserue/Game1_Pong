@@ -3,6 +3,7 @@ extends CanvasLayer
 signal start_game
 signal pause_game
 signal unpause_game
+signal playing_mode(mode)
 var score_p1: int = 0
 var score_p2: int = 0
 
@@ -42,5 +43,18 @@ func _on_start_button_pressed() -> void:
 func _on_button_toggled(toggled_on: bool) -> void:
 	if toggled_on:
 		pause_game.emit()
+		$PauseMenu.show()
 	else:
 		unpause_game.emit()
+		$PauseMenu.hide()
+
+func _on_multi_players_button_pressed() -> void:
+	$Button.toggled.emit(false)
+	playing_mode.emit("multi")
+
+func _on_single_player_button_pressed() -> void:
+	$Button.toggled.emit(false)
+	playing_mode.emit("single")
+
+func _on_pause_menu_visibility_changed() -> void:
+	pass # Replace with function body.
