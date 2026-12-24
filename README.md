@@ -41,3 +41,9 @@ https://razovius.itch.io/pong
 # Resources
 - 20 games challenge: https://20_games_challenge.gitlab.io/challenge/
 - The Godot Engine: https://godotengine.org/
+
+# Credits
+SFX credits to Ovani Sound (https://store.godotengine.org/asset/ovani-sound/sound-fx-starter-pack-vol/)
+
+# Disclaimer
+No generative AI was used in this project.
